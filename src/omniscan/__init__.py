@@ -2,6 +2,6 @@
 
 from omniscan.gpu.timeline import mark
 
-__version__ = "0.1.12"
+__version__ = "0.1.13"
 
 mark("omniscan imported")

@@ -772,7 +772,7 @@ wheels = [
 
 [[package]]
 name = "omniscan"
-version = "0.1.12"
+version = "0.1.13"
 source = { editable = "." }
 dependencies = [
     { name = "certifi" },
