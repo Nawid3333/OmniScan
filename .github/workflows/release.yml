@@ -94,7 +94,7 @@ jobs:
             echo "go=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.2.0 (no floating major tags since v8: pinned)
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.2.0 (no floating major tags since v8: pinned)
         if: steps.check.outputs.go == 'true' || steps.check.outputs.resume != ''
 
       - name: Version
